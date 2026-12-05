@@ -1,7 +1,7 @@
 {
  "season": "Season 16",
  "tournament": "Flatline Faithful",
- "updated": "2026-11-26T16:27:02+00:00",
+ "updated": "2026-12-05T17:23:18+00:00",
  "events": [
   {
    "date": "2026-08-06",
@@ -2306,20 +2306,192 @@
     ],
     "payout": 13
    }
+  },
+  {
+   "date": "2026-12-03",
+   "number": 454,
+   "entrants": 20,
+   "players": 17,
+   "buyIn": "23+2",
+   "bounty": 5.0,
+   "prizePool": 360.0,
+   "start": "2026-12-03 19:00:06",
+   "stop": "2026-12-03 22:10:10",
+   "results": [
+    {
+     "place": 1,
+     "handle": "LawlessWC",
+     "winnings": 162.0,
+     "bounties": 40.0,
+     "reentries": 0,
+     "points": 9.915
+    },
+    {
+     "place": 2,
+     "handle": "A8_Fold_Path",
+     "winnings": 105.12,
+     "bounties": 15.0,
+     "reentries": 0,
+     "points": 7.011
+    },
+    {
+     "place": 3,
+     "handle": "marinjon",
+     "winnings": 61.56,
+     "bounties": 20.0,
+     "reentries": 0,
+     "points": 5.724
+    },
+    {
+     "place": 4,
+     "handle": "jalt",
+     "winnings": 31.32,
+     "bounties": 5.0,
+     "reentries": 0,
+     "points": 4.957
+    },
+    {
+     "place": 5,
+     "handle": "Manzoniman",
+     "winnings": 0.0,
+     "bounties": 5.0,
+     "reentries": 0,
+     "points": 4.434
+    },
+    {
+     "place": 6,
+     "handle": "winston",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 0,
+     "points": 4.048
+    },
+    {
+     "place": 7,
+     "handle": "LarsEricson",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 0,
+     "points": 3.747
+    },
+    {
+     "place": 8,
+     "handle": "CrazyIdeas",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 0,
+     "points": 3.505
+    },
+    {
+     "place": 9,
+     "handle": "Polarized616",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 0,
+     "points": 3.305
+    },
+    {
+     "place": 10,
+     "handle": "Scamp",
+     "winnings": 0.0,
+     "bounties": 5.0,
+     "reentries": 0,
+     "points": 3.135
+    },
+    {
+     "place": 11,
+     "handle": "LASwank",
+     "winnings": 0.0,
+     "bounties": 5.0,
+     "reentries": 1,
+     "points": 2.989
+    },
+    {
+     "place": 12,
+     "handle": "SvenGolly",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 0,
+     "points": 2.862
+    },
+    {
+     "place": 13,
+     "handle": "Berkeley124",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 0,
+     "points": 2.75
+    },
+    {
+     "place": 14,
+     "handle": "Lagunator",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 0,
+     "points": 2.65
+    },
+    {
+     "place": 15,
+     "handle": "ytrabbit",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 1,
+     "points": 2.56
+    },
+    {
+     "place": 16,
+     "handle": "LAWolfie",
+     "winnings": 0.0,
+     "bounties": 5.0,
+     "reentries": 0,
+     "points": 2.479
+    },
+    {
+     "place": 17,
+     "handle": "ChoppedRiver",
+     "winnings": 0.0,
+     "bounties": 0.0,
+     "reentries": 1,
+     "points": 2.405
+    }
+   ],
+   "highHand": {
+    "name": "Full House, Fives full of Threes",
+    "winners": [
+     {
+      "handle": "jalt",
+      "cards": [
+       "5d",
+       "5h"
+      ],
+      "board": [
+       "4s",
+       "5c",
+       "3h",
+       "2d",
+       "3d"
+      ],
+      "time": "19:09",
+      "hand": "185828-9",
+      "payout": 20
+     }
+    ],
+    "payout": 20
+   }
   }
  ],
  "standings": [
   {
    "handle": "ytrabbit",
-   "points": 69.132,
-   "avgPoints": 5.318,
-   "played": 13,
+   "points": 71.692,
+   "avgPoints": 5.121,
+   "played": 14,
    "wins": 3,
    "cashes": 6,
-   "cashPct": 0.462,
+   "cashPct": 0.429,
    "winnings": 602.63,
    "bounties": 115.0,
-   "reentries": 4,
+   "reentries": 5,
    "best": 1,
    "weeks": [
     [
@@ -2390,6 +2562,11 @@
      10,
      2.747,
      false
+    ],
+    [
+     15,
+     2.56,
+     false
     ]
    ],
    "rankHistory": [
@@ -2409,20 +2586,21 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "rank": 1
   },
   {
    "handle": "LAWolfie",
-   "points": 67.643,
-   "avgPoints": 5.203,
-   "played": 13,
+   "points": 70.122,
+   "avgPoints": 5.009,
+   "played": 14,
    "wins": 2,
    "cashes": 8,
-   "cashPct": 0.615,
+   "cashPct": 0.571,
    "winnings": 589.73,
-   "bounties": 120.0,
+   "bounties": 125.0,
    "reentries": 1,
    "best": 1,
    "weeks": [
@@ -2494,6 +2672,11 @@
      4,
      4.344,
      false
+    ],
+    [
+     16,
+     2.479,
+     false
     ]
    ],
    "rankHistory": [
@@ -2513,18 +2696,19 @@
     4,
     3,
     2,
+    2,
     2
    ],
    "rank": 2
   },
   {
    "handle": "Polarized616",
-   "points": 65.201,
-   "avgPoints": 4.347,
-   "played": 15,
+   "points": 68.506,
+   "avgPoints": 4.282,
+   "played": 16,
    "wins": 1,
    "cashes": 4,
-   "cashPct": 0.267,
+   "cashPct": 0.25,
    "winnings": 301.26,
    "bounties": 60.0,
    "reentries": 1,
@@ -2606,6 +2790,11 @@
      6,
      3.547,
      false
+    ],
+    [
+     9,
+     3.305,
+     false
     ]
    ],
    "rankHistory": [
@@ -2625,21 +2814,128 @@
     2,
     2,
     3,
+    3,
     3
    ],
    "rank": 3
   },
   {
+   "handle": "CrazyIdeas",
+   "points": 67.373,
+   "avgPoints": 5.183,
+   "played": 13,
+   "wins": 3,
+   "cashes": 6,
+   "cashPct": 0.462,
+   "winnings": 585.74,
+   "bounties": 150.0,
+   "reentries": 5,
+   "best": 1,
+   "weeks": [
+    [
+     3,
+     5.653,
+     true
+    ],
+    [
+     9,
+     2.955,
+     false
+    ],
+    null,
+    [
+     1,
+     8.866,
+     true
+    ],
+    null,
+    [
+     8,
+     3.135,
+     false
+    ],
+    null,
+    [
+     3,
+     5.749,
+     true
+    ],
+    [
+     1,
+     9.442,
+     true
+    ],
+    [
+     5,
+     4.379,
+     false
+    ],
+    null,
+    [
+     7,
+     3.499,
+     false
+    ],
+    [
+     10,
+     2.986,
+     false
+    ],
+    [
+     2,
+     5.998,
+     true
+    ],
+    [
+     14,
+     2.519,
+     false
+    ],
+    null,
+    [
+     1,
+     8.687,
+     true
+    ],
+    [
+     8,
+     3.505,
+     false
+    ]
+   ],
+   "rankHistory": [
+    3,
+    5,
+    8,
+    2,
+    6,
+    5,
+    7,
+    4,
+    2,
+    3,
+    4,
+    4,
+    5,
+    3,
+    4,
+    5,
+    5,
+    4
+   ],
+   "rank": 4
+  },
+  {
    "handle": "ChoppedRiver",
-   "points": 64.822,
-   "avgPoints": 4.63,
-   "played": 14,
+   "points": 67.227,
+   "avgPoints": 4.482,
+   "played": 15,
    "wins": 1,
    "cashes": 6,
-   "cashPct": 0.429,
+   "cashPct": 0.4,
    "winnings": 539.57,
    "bounties": 110.0,
-   "reentries": 1,
+   "reentries": 2,
    "best": 1,
    "weeks": [
     [
@@ -2714,6 +3010,11 @@
      3,
      5.016,
      true
+    ],
+    [
+     17,
+     2.405,
+     false
     ]
    ],
    "rankHistory": [
@@ -2733,118 +3034,19 @@
     5,
     5,
     4,
-    4
-   ],
-   "rank": 4
-  },
-  {
-   "handle": "CrazyIdeas",
-   "points": 63.868,
-   "avgPoints": 5.322,
-   "played": 12,
-   "wins": 3,
-   "cashes": 6,
-   "cashPct": 0.5,
-   "winnings": 585.74,
-   "bounties": 150.0,
-   "reentries": 5,
-   "best": 1,
-   "weeks": [
-    [
-     3,
-     5.653,
-     true
-    ],
-    [
-     9,
-     2.955,
-     false
-    ],
-    null,
-    [
-     1,
-     8.866,
-     true
-    ],
-    null,
-    [
-     8,
-     3.135,
-     false
-    ],
-    null,
-    [
-     3,
-     5.749,
-     true
-    ],
-    [
-     1,
-     9.442,
-     true
-    ],
-    [
-     5,
-     4.379,
-     false
-    ],
-    null,
-    [
-     7,
-     3.499,
-     false
-    ],
-    [
-     10,
-     2.986,
-     false
-    ],
-    [
-     2,
-     5.998,
-     true
-    ],
-    [
-     14,
-     2.519,
-     false
-    ],
-    null,
-    [
-     1,
-     8.687,
-     true
-    ]
-   ],
-   "rankHistory": [
-    3,
-    5,
-    8,
-    2,
-    6,
-    5,
-    7,
     4,
-    2,
-    3,
-    4,
-    4,
-    5,
-    3,
-    4,
-    5,
     5
    ],
    "rank": 5
   },
   {
    "handle": "Berkeley124",
-   "points": 55.632,
-   "avgPoints": 3.709,
-   "played": 15,
+   "points": 58.382,
+   "avgPoints": 3.649,
+   "played": 16,
    "wins": 1,
    "cashes": 2,
-   "cashPct": 0.133,
+   "cashPct": 0.125,
    "winnings": 186.73,
    "bounties": 40.0,
    "reentries": 1,
@@ -2926,6 +3128,11 @@
      9,
      2.896,
      false
+    ],
+    [
+     13,
+     2.75,
+     false
     ]
    ],
    "rankHistory": [
@@ -2945,21 +3152,22 @@
     6,
     8,
     8,
+    6,
     6
    ],
    "rank": 6
   },
   {
    "handle": "LASwank",
-   "points": 54.81,
-   "avgPoints": 4.567,
-   "played": 12,
+   "points": 57.799,
+   "avgPoints": 4.446,
+   "played": 13,
    "wins": 1,
    "cashes": 5,
-   "cashPct": 0.417,
+   "cashPct": 0.385,
    "winnings": 292.9,
-   "bounties": 90.0,
-   "reentries": 7,
+   "bounties": 95.0,
+   "reentries": 8,
    "best": 1,
    "weeks": [
     [
@@ -3026,7 +3234,12 @@
      3.449,
      false
     ],
-    null
+    null,
+    [
+     11,
+     2.989,
+     false
+    ]
    ],
    "rankHistory": [
     7,
@@ -3045,20 +3258,21 @@
     8,
     7,
     6,
+    7,
     7
    ],
    "rank": 7
   },
   {
    "handle": "Scamp",
-   "points": 53.969,
-   "avgPoints": 3.598,
-   "played": 15,
+   "points": 57.104,
+   "avgPoints": 3.569,
+   "played": 16,
    "wins": 0,
    "cashes": 3,
-   "cashPct": 0.2,
+   "cashPct": 0.188,
    "winnings": 191.06,
-   "bounties": 55.0,
+   "bounties": 60.0,
    "reentries": 6,
    "best": 2,
    "weeks": [
@@ -3138,7 +3352,12 @@
      2.519,
      false
     ],
-    null
+    null,
+    [
+     10,
+     3.135,
+     false
+    ]
    ],
    "rankHistory": [
     2,
@@ -3157,20 +3376,21 @@
     7,
     6,
     7,
+    8,
     8
    ],
    "rank": 8
   },
   {
    "handle": "A8_Fold_Path",
-   "points": 48.829,
-   "avgPoints": 3.756,
-   "played": 13,
+   "points": 55.84,
+   "avgPoints": 3.989,
+   "played": 14,
    "wins": 1,
-   "cashes": 2,
-   "cashPct": 0.154,
-   "winnings": 108.79,
-   "bounties": 65.0,
+   "cashes": 3,
+   "cashPct": 0.214,
+   "winnings": 213.91,
+   "bounties": 80.0,
    "reentries": 1,
    "best": 1,
    "weeks": [
@@ -3242,6 +3462,11 @@
      11,
      2.619,
      false
+    ],
+    [
+     2,
+     7.011,
+     true
     ]
    ],
    "rankHistory": [
@@ -3261,18 +3486,19 @@
     10,
     10,
     10,
+    9,
     9
    ],
    "rank": 9
   },
   {
    "handle": "winston",
-   "points": 48.342,
-   "avgPoints": 3.719,
-   "played": 13,
+   "points": 52.39,
+   "avgPoints": 3.742,
+   "played": 14,
    "wins": 0,
    "cashes": 3,
-   "cashPct": 0.231,
+   "cashPct": 0.214,
    "winnings": 135.81,
    "bounties": 30.0,
    "reentries": 3,
@@ -3346,6 +3572,11 @@
      2,
      6.143,
      true
+    ],
+    [
+     6,
+     4.048,
+     false
     ]
    ],
    "rankHistory": [
@@ -3365,20 +3596,21 @@
     11,
     12,
     12,
+    10,
     10
    ],
    "rank": 10
   },
   {
    "handle": "Manzoniman",
-   "points": 47.015,
-   "avgPoints": 4.702,
-   "played": 10,
+   "points": 51.449,
+   "avgPoints": 4.677,
+   "played": 11,
    "wins": 2,
    "cashes": 2,
-   "cashPct": 0.2,
+   "cashPct": 0.182,
    "winnings": 236.29,
-   "bounties": 65.0,
+   "bounties": 70.0,
    "reentries": 0,
    "best": 1,
    "weeks": [
@@ -3438,7 +3670,12 @@
     ],
     null,
     null,
-    null
+    null,
+    [
+     5,
+     4.434,
+     false
+    ]
    ],
    "rankHistory": [
     9,
@@ -3457,18 +3694,19 @@
     9,
     9,
     9,
+    11,
     11
    ],
    "rank": 11
   },
   {
    "handle": "Lagunator",
-   "points": 44.884,
-   "avgPoints": 3.74,
-   "played": 12,
+   "points": 47.534,
+   "avgPoints": 3.656,
+   "played": 13,
    "wins": 0,
    "cashes": 3,
-   "cashPct": 0.25,
+   "cashPct": 0.231,
    "winnings": 85.95,
    "bounties": 30.0,
    "reentries": 1,
@@ -3538,7 +3776,12 @@
      4.878,
      true
     ],
-    null
+    null,
+    [
+     14,
+     2.65,
+     false
+    ]
    ],
    "rankHistory": [
     4,
@@ -3557,20 +3800,21 @@
     12,
     11,
     11,
+    12,
     12
    ],
    "rank": 12
   },
   {
    "handle": "jalt",
-   "points": 36.09,
-   "avgPoints": 3.609,
-   "played": 10,
+   "points": 41.047,
+   "avgPoints": 3.732,
+   "played": 11,
    "wins": 0,
-   "cashes": 2,
-   "cashPct": 0.2,
-   "winnings": 120.73,
-   "bounties": 70.0,
+   "cashes": 3,
+   "cashPct": 0.273,
+   "winnings": 152.05,
+   "bounties": 75.0,
    "reentries": 3,
    "best": 2,
    "weeks": [
@@ -3630,6 +3874,11 @@
      7,
      3.283,
      false
+    ],
+    [
+     4,
+     4.957,
+     true
     ]
    ],
    "rankHistory": [
@@ -3649,90 +3898,23 @@
     13,
     13,
     13,
+    13,
     13
    ],
    "rank": 13
   },
   {
-   "handle": "LarsEricson",
-   "points": 25.477,
-   "avgPoints": 6.369,
-   "played": 4,
-   "wins": 2,
-   "cashes": 2,
-   "cashPct": 0.5,
-   "winnings": 240.42,
-   "bounties": 75.0,
-   "reentries": 3,
-   "best": 1,
-   "weeks": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    [
-     9,
-     3.022,
-     false
-    ],
-    [
-     8,
-     3.273,
-     false
-    ],
-    null,
-    null,
-    [
-     1,
-     9.425,
-     true
-    ],
-    [
-     1,
-     9.757,
-     true
-    ],
-    null
-   ],
-   "rankHistory": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    21,
-    17,
-    17,
-    18,
-    16,
-    14,
-    14
-   ],
-   "rank": 14
-  },
-  {
    "handle": "LawlessWC",
-   "points": 22.356,
-   "avgPoints": 4.471,
-   "played": 5,
-   "wins": 0,
-   "cashes": 2,
-   "cashPct": 0.4,
-   "winnings": 161.5,
-   "bounties": 30.0,
+   "points": 32.271,
+   "avgPoints": 5.378,
+   "played": 6,
+   "wins": 1,
+   "cashes": 3,
+   "cashPct": 0.5,
+   "winnings": 323.5,
+   "bounties": 70.0,
    "reentries": 2,
-   "best": 2,
+   "best": 1,
    "weeks": [
     null,
     [
@@ -3770,7 +3952,12 @@
     null,
     null,
     null,
-    null
+    null,
+    [
+     1,
+     9.915,
+     true
+    ]
    ],
    "rankHistory": [
     null,
@@ -3789,9 +3976,162 @@
     14,
     14,
     15,
+    15,
+    14
+   ],
+   "rank": 14
+  },
+  {
+   "handle": "LarsEricson",
+   "points": 29.224,
+   "avgPoints": 5.845,
+   "played": 5,
+   "wins": 2,
+   "cashes": 2,
+   "cashPct": 0.4,
+   "winnings": 240.42,
+   "bounties": 75.0,
+   "reentries": 3,
+   "best": 1,
+   "weeks": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     9,
+     3.022,
+     false
+    ],
+    [
+     8,
+     3.273,
+     false
+    ],
+    null,
+    null,
+    [
+     1,
+     9.425,
+     true
+    ],
+    [
+     1,
+     9.757,
+     true
+    ],
+    null,
+    [
+     7,
+     3.747,
+     false
+    ]
+   ],
+   "rankHistory": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    21,
+    17,
+    17,
+    18,
+    16,
+    14,
+    14,
     15
    ],
    "rank": 15
+  },
+  {
+   "handle": "SvenGolly",
+   "points": 22.137,
+   "avgPoints": 3.69,
+   "played": 6,
+   "wins": 0,
+   "cashes": 1,
+   "cashPct": 0.167,
+   "winnings": 82.33,
+   "bounties": 10.0,
+   "reentries": 0,
+   "best": 3,
+   "weeks": [
+    null,
+    [
+     3,
+     5.119,
+     true
+    ],
+    null,
+    null,
+    [
+     10,
+     2.668,
+     false
+    ],
+    [
+     6,
+     3.62,
+     false
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     6,
+     3.983,
+     false
+    ],
+    [
+     5,
+     3.885,
+     false
+    ],
+    [
+     12,
+     2.862,
+     false
+    ]
+   ],
+   "rankHistory": [
+    null,
+    10,
+    13,
+    14,
+    14,
+    14,
+    15,
+    15,
+    15,
+    16,
+    16,
+    16,
+    16,
+    16,
+    17,
+    17,
+    17,
+    16
+   ],
+   "rank": 16
   },
   {
    "handle": "WillBetOn72",
@@ -3842,7 +4182,8 @@
      8,
      3.071,
      false
-    ]
+    ],
+    null
    ],
    "rankHistory": [
     8,
@@ -3861,78 +4202,7 @@
     15,
     15,
     16,
-    16
-   ],
-   "rank": 16
-  },
-  {
-   "handle": "SvenGolly",
-   "points": 19.275,
-   "avgPoints": 3.855,
-   "played": 5,
-   "wins": 0,
-   "cashes": 1,
-   "cashPct": 0.2,
-   "winnings": 82.33,
-   "bounties": 10.0,
-   "reentries": 0,
-   "best": 3,
-   "weeks": [
-    null,
-    [
-     3,
-     5.119,
-     true
-    ],
-    null,
-    null,
-    [
-     10,
-     2.668,
-     false
-    ],
-    [
-     6,
-     3.62,
-     false
-    ],
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    [
-     6,
-     3.983,
-     false
-    ],
-    [
-     5,
-     3.885,
-     false
-    ]
-   ],
-   "rankHistory": [
-    null,
-    10,
-    13,
-    14,
-    14,
-    14,
-    15,
-    15,
-    15,
     16,
-    16,
-    16,
-    16,
-    16,
-    17,
-    17,
     17
    ],
    "rank": 17
@@ -3982,6 +4252,7 @@
      4.363,
      false
     ],
+    null,
     null
    ],
    "rankHistory": [
@@ -4001,9 +4272,76 @@
     20,
     19,
     18,
+    18,
     18
    ],
    "rank": 18
+  },
+  {
+   "handle": "marinjon",
+   "points": 13.495,
+   "avgPoints": 4.498,
+   "played": 3,
+   "wins": 0,
+   "cashes": 2,
+   "cashPct": 0.667,
+   "winnings": 86.35,
+   "bounties": 40.0,
+   "reentries": 0,
+   "best": 3,
+   "weeks": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    [
+     4,
+     4.629,
+     true
+    ],
+    null,
+    null,
+    [
+     9,
+     3.142,
+     false
+    ],
+    null,
+    null,
+    [
+     3,
+     5.724,
+     true
+    ]
+   ],
+   "rankHistory": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    21,
+    21,
+    22,
+    20,
+    20,
+    20,
+    19
+   ],
+   "rank": 19
   },
   {
    "handle": "Sheryl",
@@ -4050,6 +4388,7 @@
      2.608,
      false
     ],
+    null,
     null
    ],
    "rankHistory": [
@@ -4069,66 +4408,7 @@
     17,
     18,
     19,
-    19
-   ],
-   "rank": 19
-  },
-  {
-   "handle": "marinjon",
-   "points": 7.771,
-   "avgPoints": 3.885,
-   "played": 2,
-   "wins": 0,
-   "cashes": 1,
-   "cashPct": 0.5,
-   "winnings": 24.79,
-   "bounties": 20.0,
-   "reentries": 0,
-   "best": 4,
-   "weeks": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    [
-     4,
-     4.629,
-     true
-    ],
-    null,
-    null,
-    [
-     9,
-     3.142,
-     false
-    ],
-    null,
-    null
-   ],
-   "rankHistory": [
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    null,
-    21,
-    21,
-    22,
-    20,
-    20,
+    19,
     20
    ],
    "rank": 20
@@ -4170,6 +4450,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "rankHistory": [
@@ -4187,6 +4468,7 @@
     18,
     18,
     19,
+    21,
     21,
     21,
     21
@@ -4230,6 +4512,7 @@
     null,
     null,
     null,
+    null,
     null
    ],
    "rankHistory": [
@@ -4247,6 +4530,7 @@
     20,
     20,
     21,
+    22,
     22,
     22,
     22
@@ -4286,6 +4570,7 @@
      3.085,
      false
     ],
+    null,
     null
    ],
    "rankHistory": [
@@ -4304,6 +4589,7 @@
     null,
     null,
     null,
+    23,
     23,
     23
    ],
